@@ -19,6 +19,7 @@ let package = Package(
 		.package(url: "https://github.com/eu-digital-identity-wallet/eudi-lib-ios-openid4vci-swift.git", exact: "0.50.0"),
 		.package(url: "https://github.com/eu-digital-identity-wallet/eudi-lib-ios-openid4vp-swift.git", exact: "0.35.1"),
 		.package(url: "https://github.com/eu-digital-identity-wallet/eudi-lib-ios-statium-swift.git", exact: "0.5.0"),
+		.package(url: "https://github.com/Node-Zero-Labs/SwiftCopyableMacro.git", branch: "ios16-swift-6.3"),
     	.package(url: "https://github.com/apple/swift-docc-plugin", from: "1.5.0"),
 	],
 	targets: [
@@ -33,6 +34,7 @@ let package = Package(
 				.product(name: "OpenID4VCI", package: "eudi-lib-ios-openid4vci-swift"),
 				.product(name: "eudi-lib-sdjwt-swift", package: "eudi-lib-sdjwt-swift"),
 				.product(name: "StatiumSwift", package: "eudi-lib-ios-statium-swift"),
+				.product(name: "Copyable", package: "SwiftCopyableMacro"),
 			]
 		),
 		.testTarget(
